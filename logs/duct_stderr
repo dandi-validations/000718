@@ -1,0 +1,53 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-25 14:10:40,550 [    INFO] Validating 20 files
+2026-12-25 14:10:50,702 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:10:50,713 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:10:51,021 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:10:51,389 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:10:51,389 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:10:51,598 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:10:51,646 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:10:51,712 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:10:53,600 [    INFO] [1/20] sub-Ca-EEG2-1/sub-Ca-EEG2-1_ses-Week.nwb: 1 issue
+2026-12-25 14:10:54,037 [    INFO] [2/20] sub-Ca-EEG2-1/sub-Ca-EEG2-1_ses-Recall1_image+ophys.nwb: 1 issue
+2026-12-25 14:10:54,291 [    INFO] [3/20] sub-Ca-EEG2-1/sub-Ca-EEG2-1_ses-FC_image+ophys.nwb: 1 issue
+2026-12-25 14:10:54,786 [    INFO] [4/20] sub-Ca-EEG3-4/sub-Ca-EEG3-4_ses-FC_image+ophys.nwb: 1 issue
+2026-12-25 14:10:55,402 [    INFO] [5/20] sub-Ca-EEG2-1/sub-Ca-EEG2-1_ses-NeutralExposure_image+ophys.nwb: 1 issue
+2026-12-25 14:10:56,459 [    INFO] [6/20] sub-Ca-EEG3-4/sub-Ca-EEG3-4_ses-NeutralExposure_image+ophys.nwb: 1 issue
+2026-12-25 14:10:56,502 [    INFO] [7/20] sub-Ca-EEG3-4/sub-Ca-EEG3-4_ses-OfflineDay2Session1_ophys.nwb: OK
+2026-12-25 14:10:56,618 [    INFO] [8/20] sub-Ca-EEG2-1/sub-Ca-EEG2-1_ses-OfflineDay2Session1_ophys.nwb: OK
+2026-12-25 14:10:56,768 [    INFO] [9/20] sub-Ca-EEG2-1/sub-Ca-EEG2-1_ses-Recall1_image+ophys/d6404e63-f748-473a-97a4-88ae3755878b_external_file_0.wmv: OK
+2026-12-25 14:10:56,829 [    INFO] [10/20] sub-Ca-EEG2-1/sub-Ca-EEG2-1_ses-FC_image+ophys/170838a7-3dd9-403d-be96-39786e5dc4b3_external_file_0.wmv: OK
+2026-12-25 14:10:56,880 [    INFO] [11/20] sub-Ca-EEG2-1/sub-Ca-EEG2-1_ses-NeutralExposure_image+ophys/2930ccda-bf86-4d71-96ad-935848d644b4_external_file_0.wmv: OK
+2026-12-25 14:10:56,931 [    INFO] [12/20] sub-Ca-EEG3-4/sub-Ca-EEG3-4_ses-Recall1_image+ophys/39f90d26-08ac-406c-8a0b-5a0b04443981_external_file_0.wmv: OK
+2026-12-25 14:10:56,979 [    INFO] [13/20] sub-Ca-EEG3-4/sub-Ca-EEG3-4_ses-FC_image+ophys/b0826a1c-4b6e-46f2-9ba3-64023e60ea01_external_file_0.wmv: OK
+2026-12-25 14:11:01,748 [    INFO] [14/20] sub-Ca-EEG3-4/sub-Ca-EEG3-4_ses-OfflineDay1Session1_ophys.nwb: OK
+2026-12-25 14:11:01,794 [    INFO] [15/20] sub-Ca-EEG3-4/sub-Ca-EEG3-4_ses-Recall3_image+ophys/d4343ed6-6389-4dd8-a0f7-297036cca322_external_file_0.wmv: OK
+2026-12-25 14:11:02,172 [    INFO] [16/20] sub-Ca-EEG3-4/sub-Ca-EEG3-4_ses-Recall2_image+ophys.nwb: 1 issue
+2026-12-25 14:11:02,219 [    INFO] [17/20] sub-Ca-EEG3-4/sub-Ca-EEG3-4_ses-Recall2_image+ophys/270c62a9-65ea-464b-beb3-80cb19793880_external_file_0.wmv: OK
+2026-12-25 14:11:02,755 [    INFO] [18/20] sub-Ca-EEG3-4/sub-Ca-EEG3-4_ses-Recall3_image+ophys.nwb: 1 issue
+2026-12-25 14:11:02,972 [    INFO] [19/20] sub-Ca-EEG3-4/sub-Ca-EEG3-4_ses-Recall1_image+ophys.nwb: 1 issue
+2026-12-25 14:11:03,017 [    INFO] [20/20] sub-Ca-EEG3-4/sub-Ca-EEG3-4_ses-NeutralExposure_image+ophys/4de417b9-0619-4bff-a334-bfb87e9aef67_external_file_0.wmv: OK
+2026-12-25 14:11:03,957 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 29
+By severity:
+  ERROR: 8
+  WARNING: 1
+  INFO: 20
+By validator:
+  dandi: 20
+  nwbinspector: 9
+By standard:
+  DANDI-LAYOUT: 20
+  N/A: 9
+2026-12-25 14:11:03,957 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.25-14.10.38Z-4060.log
+2026-12-25 14:11:04,507 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.25-14.11.04Z-8869.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
